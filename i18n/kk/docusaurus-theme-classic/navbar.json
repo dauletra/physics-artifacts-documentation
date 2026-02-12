@@ -1,0 +1,10 @@
+{
+  "title": {
+    "message": "Physics Artifacts",
+    "description": "The title in the navbar"
+  },
+  "logo.alt": {
+    "message": "Logo",
+    "description": "The alt text of navbar logo"
+  }
+}
